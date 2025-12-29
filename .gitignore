@@ -1,0 +1,18 @@
+# Docker persistence volumes (Local data)
+kafka-data/
+zookeeper-data/
+zookeeper-log/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+
+# Environment files
+.env
+
+# System files
+.DS_Store
